@@ -1,0 +1,335 @@
+{
+  "itinerari": [
+    {
+      "id": "Vidal_Roma",
+      "nome": "Tra pietre e parole",
+      "sottotitolo": "La Roma di Vidal",
+      "personaggio": {
+        "nome": "Gore Vidal",
+        "anni": "1925-2012",
+        "professione": "Scrittore",
+        "nazionalita": "Americana",
+        "biografia_breve": "Scrittore e intelletuale americano, noto per le sue analisi critiche in ambito storico e politico. Visse a lungo in Italia e in questo periodo osservò Roma come simbolo della continuità degli imperi.",
+        "immagine": "assets/personaggi/respighi.jpg",
+        "opere_correlate": [
+          "Creation (1981)",
+          "Empire (1987)"
+          
+        ]
+      },
+      "tema": "Letteratura e storia",
+      "categoria": "Cultura",
+      "durata_totale_ore": 3,
+      "difficolta": "facile",
+      "immagine_copertina": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=800&q=80",
+      "distanza_totale_km": 3.6,
+      "periodo_consigliato": "Primavera/Autunno (temperature miti)",
+      "stagione_migliore": ["marzo", "aprile", "settembre", "ottobre"],
+      "descrizione": "Un percorso nella città di Roma attraverso i luoghi simbolo osservati con lo sguardo critico di Gore Vidal. La passeggiata unisce storia, potere e cultura, offrendo una lettura moderna della città eterna.",
+      "note_logistiche": "Percorso a piedi nel centro storico. Scarpe comode consigliate.",
+      "accessibilita": "Facilmente accessibile a piedi e con mezzi pubblici, sopratutto bus.",
+      "costo_stimato": "Gratuito",
+      "tappe": [
+        {
+          "numero": 1,
+          "poi_id": "Samuel Barber - Adagio for Strings",
+          "orario_consigliato": "07:30",
+          "momento_giornata": "alba",
+          "durata_visita_min": 30,
+          "coordinate": [41.895278, 12.476944],
+          "nome": "Largo di Torre Argentina",
+          "descrizione_breve": "Area archeologica che mostra la stratificazione tra Roma antica e moderna.",
+          "indicazioni_arrivo": "Raggiungibile in molteplici modi, tramite tram 8 o vari autobus come: 30,46,70,81,87",
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Adagio For Strings",
+              "brano_completo": "Adagio for Strings",
+              "compositore": "Samuel Barber",
+              "durata_sec":480,
+              "tonalita": "",
+              "organico": "Orchestra",
+              "anno_composizione": 1936,
+              "descrizione_musicale": "Un crescendo lento e struggente che accompagna la sensazione di rovina e sospensione del tempo, perfetto per le rovine di Largo di Torre Argentina dove la storia antica convive con la città moderna.",
+              
+               "youtube_url": "",
+              "note_ascolto": "Ascoltare camminando lentamente tra le rovine: la musica amplifica il contrasto tra il silenzio archeologico e il traffico romano circostante."
+            },
+            "letteratura": {
+              "citazione": "Non c'è nulla di più effimero della gloria di un impero, tranne forse la memoria di chi credeva che sarebbe durato per sempre",
+              "autore": "Gore Vidal",
+              "opera": "La creazione",
+              "anno": 1881,
+              "contesto": "Nella Creazione, Vidal analizza come le grandi civiltà (Grecia, India, Cina) si considerino eterne mentre sono già in declino. Largo Argentina, con i suoi templi repubblicani ridotti a rovine in mezzo al traffico moderno, è la manifestazione fisica di questo concetto."
+            },
+            "atmosfera": {
+              "momento": "alba",
+              "luce": "dorata e radente, con ombre lunghe",
+              "suoni_ambiente": [
+                "canto degli uccelli (merli, passeri)",
+                "traffico ridotto circostante"
+                
+              ],
+              "temperatura_stimata": "13-15°C",
+              "affollamento": "minimo ",
+              "consiglio_fotografico": "Luce perfetta, ci troviamo all'aperto.",
+              "emozione_target": "Contemplazione, malinconia"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "",
+              "architetti": [""],
+              "anno_costruzione": "",
+              "committente": "",
+              "descrizione": ""
+            }
+          },
+          "storia": "Nacque come complesso sacro nell'antica Roma repubblicana, ma nei secoli fu progressivamente inglobato dalla città moderna fino a riemergere nel Novecento durante gli scavi, rivelando i suoi templi nascosti tra palazzi e strade contemporanee.",
+          "curiosita": "Le sue rovine sono rimaste per secoli a livello sotterraneo.",
+          "metadata": {
+            "accessibilita": "ingresso a pagamento (€15)",
+            "orari_standard": "09:30-19:00 (verificare aperture straordinarie durante festività)",
+            "servizi": ["bookshop"]
+          }
+        },
+        {
+          "numero": 2,
+          "poi_id": "Ludovico Einaudi - Experience",
+          "orario_consigliato": "8:10",
+          "momento_giornata": "mattino",
+          "durata_visita_min": 45,
+          "coordinate": [41.8986, 12.4769],
+          "nome": "Pantheon",
+          "descrizione_breve": "Simbolo della continuità storica e religiosa di Roma, perfettamente conservato nel tempo.",
+          "indicazioni_arrivo": "Raggiungibile a piedi.",
+          "tempo_spostamento_da_tappa_precedente": {
+            "a_piedi": "7 min",
+            "metro": "",
+            "distanza_km": 1
+          },
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Experience",
+              "brano_completo": "Experience",
+              "compositore": "Ludovico Einaudi",
+              "durata_sec":300, 
+              "tonalita":"",
+              "descrizione_musicale": "Un crescendo emotivo che parte intimo e si espande in una dimensione quasi sacra, richiamando la luce che entra dall'oculo e la sensazione di infinito del Pantheon.",
+              "strumenti_protagonisti": "Pianoforte e archi",
+              "carattere":"",
+              "youtube_url":"",
+              "note_ascolto": "Ascoltare guardando la cupola e l'oculo: la musica amplifica la sensazione di tempo sospeso e di connessione tra cielo e spazio umano."
+            },
+            "letteratura": {
+              "citazione": "Il Pantheon è il monumento definitivo alla vanità umana: un tempio costruito per tutti gli dei che è sopravvissuto solo perché ha imparato a servire i loro nemici.",
+              "autore": "Gore Vidal",
+              "opera": "Julien",
+              "anno": 1964,
+              "contesto": "è l'unico edificio romano intatto perché nel 609 d.C. fu convertito da tempio pagano in chiesa cristiana."
+            },
+            "atmosfera": {
+              "momento": "mattino",
+              "luce": "brillante e calda",
+              "suoni_ambiente": [
+                "",
+                "rumori vari provenienti dalle attività commerciali",
+                "voci di passanti e turisti"
+              ],
+              "temperatura_stimata": "16-18°C",
+              "affollamento": "moderato (turisti mattinieri)",
+              "consiglio_fotografico": "Inquadrare il monumento non troppo vicino cosi da prenderlo al massimo della sua completezza.",
+              "emozione_target": "Senso di eternità, ammirazione, potenza"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "Romana imperiale",
+              "scultore": "",
+              "anno_costruzione": "",
+              "committente": "",
+              "materiali": "",
+              "altezza_m": 43,
+              "descrizione": ""
+            }
+          },
+          "storia": "Il Pantheon fu costruito nelle sue forme eterne su ordine dell'imperatore Adriano e salvato dall'oblio grazie alla trasformazione in chiesa cristiana.",
+          "curiosita": "Quando piove a Roma, un gioco di correnti d'aria ascensionali e un sistema particolare del pavimento creano l'illusione che l'acqua non cada all'interno, mantenendo il tempio quasi asciutto nonostante l'enorme oculo aperto sul soffitto.",
+          "metadata": {
+          "accessibilita": "gratuito, sempre accessibile da fuori, per entrare costo medio 5 euro, salvo eccezioni",
+          "orari_standard": "9/19",
+          "servizi": ["bar e ristoranti circostanti", "fermata bus"]
+          }
+        },
+        {
+          "numero": 3,
+          "poi_id": "Chopin - Nocturne op.9",
+          "orario_consigliato": "09:15",
+          "momento_giornata": "mattino",
+          "durata_visita_min": 20,
+          "coordinate": [41.905633, 12.481644],
+          "nome": "Antico caffè Greco",
+          "descrizione_breve": "L'Antico Caffè Greco, situato a via dei Condotti, è il caffè più antico di Roma fondato nel 1760 ed è un vero e proprio tempio della cultura europea.",
+          "indicazioni_arrivo": "Raggiungibile a piedi, sono circa 1 km dal Pantheon",
+          "tempo_spostamento_da_tappa_precedente": {
+            "a_piedi": "14 min",
+            "distanza_km": 1
+          },
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Nottrno op.9",
+              "brano_completo": "Notturno, opera 9",
+              "compositore": "Frédéric Chopin",
+              "durata_sec": "300" ,
+              "tonalita": "Pianoforte",
+              "descrizione_musicale": "Una melodia elegante e raffinata che richiama l'atmosfera dei salotti culturali europei, perfetta per un luogo storico frequentato da artisti e intellettuali.",
+              "citazioni_famose": "",
+              "carattere": "",
+              "spotify_url": "",
+              "youtube_url": "",
+              "note_ascolto": "Ascoltare seduti, osservando l'interno del caffè: la musica accompagna idealmente le conversazioni di artisti e letterati del passato."
+            },
+            "letteratura": {
+              "citazione": "A Roma la storia non è un ricordo: tra i velluti di un caffè puoi incrociare il fantasma di un poeta e accorgerti che, dopotutto, state solo condividendo lo stesso pomeriggio eterno.",
+              "autore": "Gore Vidal",
+              "opera": "Palinsesto",
+              "anno": 1995,
+              "contesto": "è il ritratto di un secolo di storia, che dipinge una Roma che diventa l'ultimo rifugio perfetto per l'intelletto."
+            },
+            "cinema": {
+              "film": "",
+              "regista": "",
+              "anno": 0,
+              "scena": "",
+              "descrizione": ""
+            },
+            "atmosfera": {
+              "momento": "mezzogiorno",
+              "luce": "luce calda, ombre minime, accogliente",
+              "suoni_ambiente": [
+                "Tazzine che si poggiano",
+                "voci di turisti",
+                "musica di strada (artisti)",
+                "Camerieri che lavorano"
+              ],
+              "temperatura_stimata": "18-21°C (caldo pieno)",
+              "affollamento": " alto (picco turistico)",
+              "consiglio_fotografico": "Difficile prenderlo bene con i molti turisti, consigliate foto all'interno.",
+              "emozione_target": "Eleganza, meraviglia, fascino"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "",
+              "architetto": "",
+              "scultori": [""],
+              "anno_costruzione": "",
+              "committente": "",
+              "dimensioni": "",
+              "acqua_fonte": "",
+              "descrizione": ""
+            }
+          },
+          "storia": "L'Antico Caffè Greco, fondato nel 1760, è uno dei caffè più antichi d'Europa e nel tempo è diventato un punto di incontro storico per artisti e intellettuali, simbolo della vita culturale e letteraria romana.",
+          "curiosita": "Le sue sale hanno ospitato nel tempo numerosi artisti e scrittori celebri che, seduti agli stessi tavoli, lasciavano spesso disegni, appunti e tracce del loro passaggio ancora oggi parte della sua atmosfera storica.",
+          "leggende": [
+            "Una leggenda legata all'Antico Caffè Greco racconta che tra i suoi tavoli si aggirino ancora, in forma di presenza simbolica, gli spiriti degli artisti e poeti che lo frequentavano.",
+            "",
+            ""
+          ],
+          "metadata": {
+            "accessibilita": "gratuito, sempre accessibile",
+            "orari_standard": "24/7",
+            "servizi": ["gelaterie famose", "ristoranti", "negozi di souvenir"],
+            "warning": "Attenzione ai borseggiatori in zona affollata"
+          }
+        },
+        {
+          "numero": 4,
+          "poi_id": "Gladiator  Now We Are Free  Hans Zimmer",
+          "orario_consigliato": "10:00",
+          "momento_giornata": "mezzogiorno",
+          "durata_visita_min": 45,
+          "coordinate": [41.89021, 12.492231],
+          "nome": "Colosseo",
+          "descrizione_breve": "Il colosseo è il piu importante anfiteatro romano e il monumento più imponente dell'antica Roma che ancora oggi possiamo osservare.",
+          "indicazioni_arrivo": "Si può raggiungere a piedi in 30 mn dall'Antico caffè Greco, oppure da Piazza San Silvestro che dista 4 mn a piedi dal caffè è possibile prendere o il bus numero 51 o 85.",
+          "tempo_spostamento_da_tappa_precedente": {
+            "a_piedi": "30 min",
+            "metro_piedi": "",
+            "distanza_km": 2.2
+          },
+          "esperienza_culturale": {
+            "musica": {
+              "movimento": "Now we are free",
+              "brano_completo": "Gladiator",
+              "compositore": "Hans Zimmer",
+              "durata_sec":360 ,
+              "tonalita": "Orchestra",
+              "descrizione_musicale": "Un brano epico e malinconico che unisce forza e nostalgia, evocando la grandezza dell'Impero romano e la sua inevitabile fine, proprio come il Colosseo oggi: monumento eterno ma segnato dal tempo.",
+              "carattere": "",
+              "citazioni_famose": "",
+              "spotify_url": "",
+              "youtube_url": "",
+              "note_ascolto": "Ascoltare osservando il Colosseo da una certa distanza, lasciando che la musica amplifichi il senso di grandiosità e decadenza."
+            },
+            "letteratura": {
+              "citazione": "Il Colosseo è la prova in pietra che ogni impero, per quanto si creda eterno, finisce per diventare una magnifica rovina ad uso e consumo della curiosità di quelli che verranno.",
+              "autore": "Gore Vidal",
+              "opera": "Impero",
+              "anno": 1987,
+              "contesto": "Il monumento simbolo della città."
+            },
+            "atmosfera": {
+              "momento": "mezzogiorno",
+              "luce": "dorata, potente",
+              "suoni_ambiente": [
+                "canto degli uccelli",
+                "campane di chiese in lontananza",
+                "cavalli in carrozza ",
+                "turisti"
+              ],
+              "temperatura_stimata": "22-26°C (temperatura ideale)",
+              "affollamento": "molto alto (area molto turistica)",
+              "vista_panoramica": "Sul colosseo e via dei Fori imperiali",
+              "consiglio_fotografico": "Recarsi nel parco del Colle Oppio per fare un'ottima foto tra i colori degli alberi in primavera.",
+              "emozione_target": "Ammirazione, stupore, contemplazione"
+            },
+            "arte_visiva": {
+              "stile_architettonico": "",
+              "architetto": "",
+              "anno_costruzione": "",
+              "committente": "",
+              "descrizione": "",
+              "artisti_ospitati": [""]
+            }
+          },
+          "storia": "Inaugurato nell'80 d.C. sotto l'imperatore Tito, l'Anfiteatro Flavio non non era solo un'arena di svago, ma il cuore pulsante del potere imperiale. Per oltre quattro secoli ha ospitato combattimenti vari in particolare quelli tra gladiatori romani.",
+          "curiosita": "Era in grado di ospitare circa cinquantamila spettatori, inoltre era dotato di un ingegnoso sistema di sotterranei e ascensori. Sapevi che nei primi anni l'arena veniva allagata per simulare battaglie navali?",
+          "connessione_respighi": "",
+          "metadata": {
+            "accessibilita": "Per accedere all'interno è richiesta la prenotazione (€18) circa",
+            "orari_standard": "L'ingresso all'interno è gratuito la prima domencia del mese, apre tutti i giorni dalle 8:30 alle 19",
+            "orari_speciali_tramonto": "Verificare aperture serali estive",
+            "servizi": [""]
+          }
+        }
+      ],
+      "mappa_percorso": {
+        "polyline_encoded": "esempio_encoded_string",
+        "colore_percorso": "#e74c3c",
+        "stile_linea": "dashed"
+      },
+      "consigli_pratici": [
+        "Portare bottiglia d'acqua riutilizzabile (fontanelle romane lungo il percorso)",
+        "Scarpe comode obbligatorie (3.6 km a piedi)",
+        "Cappello",
+        "Prenotare in anticipo l'ingresso al Colosseo",
+        "Considerare pausa pranzo zona Colosseo (molti ristoranti in zona)"
+      ],
+      "migliore_periodo_anno": "Marzo-Aprile o Settembre-Ottobre (luce migliore, temperature miti)",
+      "sconsigliato": ["Piena estate (troppo caldo)", "Gennaio-Febbraio (alba troppo tarda)"],
+      "cosa_portare": [
+        "Smartphone con app mappe",
+        "Bottiglia acqua",
+        "Cappello",
+        "Crema solare",
+        "Snack energetici",
+        "Batteria portatile"
+      ]
+    }
+  ]
+}
